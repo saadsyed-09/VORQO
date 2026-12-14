@@ -184,7 +184,7 @@ Need help or found a bug? Open an **Issue** on this repository, or email **saads
 
 ## 📄 License
 
-Add your license here (for example MIT), or mark the project **All Rights Reserved** if it is private.
+ **All Rights Reserved** 
 
 ---
 
